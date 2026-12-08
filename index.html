@@ -1,12 +1,12 @@
 <!--Nombre: Karla Aide Juarez Mata-->
 <!--Asignarura: Programación y desarrollo de aplicaciones web-->
-<!================================================================================>
+<!----================================================================================>
                         <!--Entregable 4 y 5-->
-<!================================================================================>
+<!----================================================================================>
                         <!--Entregable 4-->
-<!================================================================================>
+<!----================================================================================>
                         <!--Fecha: 04 de Diciembre-->
-<!===============================================================================>
+<!----===============================================================================>
 <!DOCTYPE html>
 <html lang="es"></html>
 <head>
@@ -61,6 +61,134 @@
     <a href="#contacto">Contacto</a>
   </nav>
 
+  <!--=================Sección de Introducción=================-->
+  <!--Hero -->
+  <main>
+<section class="intro" aria-labelledby="intro-title" id="inicio">
+      <h1 class="intro-title" id="intro-title">BEAUTY IN EVERY DETAIL<br><span>THE SLOANE EXPERIENCE</span></h1>
+      <p class="intro-description">Descubre el potencial de conectar tecnología con propósito</p>
+    </section>
 
+  <!--Sección del hero: video y las dos imágenes-->
+
+   <section class="gallery" id="galeria" aria-label="Galería principal">
+  <!--Aquí va el video y las dos imágenes-->
+
+  <!--  IMAGEN 1-->
+
+    <article class="media-card"> 
+        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
+<img
+          class="media-card__media media-card__image"
+          src="img/imagen 3 .png"
+          alt="Imagen representativa de la marca Olvern"
+          loading="lazy">
+
+
+
+
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <div class="media-card__content">
+          <p class="media-card__number">01 / COLOR </p>
+          <h2 class="media-card__title">TONOS<br>QUE INSPIRAN</h2>
+          <a class="media-card__link" href="#contacto">DESCUBRE LA PALETA  <span aria-hidden="true">↗️</span></a>
+        </div>
+      </article>
+
+    <!--VIDEO-->
+
+    <article class="media-card media-cardvideo" data-video-card>
+        <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
+        <video
+          class="media-card media-card-video"
+          data-hover-video
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="img/video.mp4"
+          aria-label="Video de presentación">
+          <source src="img/video.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+
+
+
+
+        <!-- Capa oscura que permite leer el texto sobre el video -->
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <!-- Texto que aparece sobre el panel -->
+        <div class="media-card__content">
+          <p class="media-card__number"> 02 / TEXTURAS </p>
+          <h2 class="media-card__title">BELLEZA<br>QUE SE SIENTE</h2>
+          <a class="media-card__link" href="#contacto">DESCUBRIR SLOANE <span aria-hidden="true">↗️</span></a>
+        </div>
+
+
+
+
+        <!-- Control visible en pantallas táctiles y accesible con teclado -->
+        <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
+          <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶️</span>
+          <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
+        </button>
+      </article>
+
+      <!--  IMAGEN 2-->
+
+       <article class="media-card">
+        <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
+        <img
+          class="media-card__media media-card__image"
+          src="img/Imagen 4.jpg"
+          alt="Fotografía que representa nuestras tonalidades"
+          loading="lazy">
+
+
+
+
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <div class="media-card__content">
+          <p class="media-card__number">03 / ESENCIA</p>
+          <h2 class="media-card__title">TU PIEL,<br>TU TONO</h2>
+          <a class="media-card__link" href="#contacto">EXPLORAR TONOS <span aria-hidden="true">↗️</span></a>
+        </div>
+      </article>
+
+
+
+
+
+      </section>
+
+
+    </main>
+
+<script src="js/script"></script>
 </body>
+
+
+
+
+
+
+
+
+
+
+
+
+
 </html>
