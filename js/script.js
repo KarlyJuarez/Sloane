@@ -187,3 +187,77 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// MENU DE SLOANE MAQUILLAJE //
+const xxx = [
+    {
+      id: 1,
+      nombre: "Second Skin | Base de maquillaje",
+      categoria: "MAQUILLAJE",
+      Image:"img/MAKE UP 1.jpg",
+      etiqueta: "Bases",
+      descripcion: "Base líquida de textura sedosa, cobertura modulable y acabado natural luminoso.",
+      precio: 799
+    },
+    {
+      id: 2,
+      nombre: "Velvet Voile | Polvo compacto",
+      categoria: "MAQUILLAJE",
+      Image:"img/MAKE UP 2.jpn"
+      etiqueta: "Polvos",
+      descripcion: "Textura ultrasuave con un delicado acabado mate y aterciopelado.",
+      precio: 699
+    },
+    {
+      id: 3,
+      nombre: "Rose Élixir | Rubor",
+      categoria: "MAQUILLAJE",
+      Image:"img/MAKE UP 3.jpn"
+      etiqueta: "Rubores",
+      descripcion: "Un delicado velo de color rosado con un refinado acabado satinado.",
+      precio: 599
+    },
+    {
+      id: 4,
+      nombre: "Noir Essence | Máscara de pestañas",
+      categoria: "MAQUILLAJE",
+      Image:"img/MAKE UP 4.jpn"
+      etiqueta: "Pestañas",
+      descripcion: "Pigmentación intensa, volumen y definición en cada aplicación.",
+      precio: 499
+    },
+    {
+      id: 5,
+      nombre: "Crystal Lumière | Gloss",
+      categoria: "MAUILLAJE",
+      Image:"img/MAKE UP 5.jpn"
+      etiqueta: "Labiales",
+      descripcion: "Brillo envolvente de textura ligera y un sofisticado velo de color",
+      precio: 399
+    },
+    {
+      id: 6,
+      nombre: "Soleil Doré | Bronceador",
+      categoria: "MAQUILLAJE",
+      Image:"img/MAKE UP 6.jpn"
+      etiqueta: "Bronceadores",
+      descripcion: "Pigmentos cálidos y luminosos inspirados en los reflejos del sol.",
+      precio: 599
+    },
+    {
+      id: 7,
+      nombre: "Limonada de Coco",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
+      precio: 60
+    },
+    {
+      id: 8,
+      nombre: "Malteada de Vainilla",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Helado artesanal batido con crema chantilly.",
+      precio: 85
+    }
+  ];

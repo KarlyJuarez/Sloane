@@ -42,7 +42,7 @@
         <img src="img/Logotipo SLOANE.png"alt="Logo de SLOANE">
       </a>
 
-
+      <!--AQUI VAN LAS OPCIONES DE NAVEGACION-->
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="main-nav__link" href="#inicio">Inicio</a>
       <a class="main-nav__link" href="#productos">Productos</a>
@@ -50,12 +50,24 @@
     </nav>
 
 
+    <!--ICONO CARRITO DE COMPRAS-->
+    <div class="header-carry">
+
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
+   
+
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
    </div>
+  </div>
   </header>
 
   <!-- Menú desplegable móvil. para el modal. -->
@@ -70,7 +82,7 @@
   <main>
 <section class="intro" aria-labelledby="intro-title" id="inicio">
       <h1 class="intro-title" id="intro-title">BEAUTY IN EVERY DETAIL<br><span>THE SLOANE EXPERIENCE</span></h1>
-      <p class="intro-description">La sofisticación de lo sutil, el encanto de lo auténtico.</p>
+      <p class="intro-description">BEAUTY COLLECTION.</p>
     </section>
 
   <!--Sección del hero: video y las dos imágenes-->
@@ -99,7 +111,7 @@
         <div class="media-card__content">
           <p class="media-card__number">01 / COLOR </p>
           <h2 class="media-card__title">TONOS<br>QUE INSPIRAN</h2>
-          <a class="media-card__link" href="#contacto">DESCUBRE LA PALETA  <span aria-hidden="true">↗️</span></a>
+          <a class="media-card__link" href="#contacto">DESCUBRE LA PALETA  <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
@@ -133,7 +145,7 @@
         <div class="media-card__content">
           <p class="media-card__number"> 02 / TEXTURAS </p>
           <h2 class="media-card__title">BELLEZA<br>QUE SE SIENTE</h2>
-          <a class="media-card__link" href="#contacto">DESCUBRIR SLOANE <span aria-hidden="true">↗️</span></a>
+          <a class="media-card__link" href="#contacto">DESCUBRIR SLOANE <span aria-hidden="true">↗</span></a>
         </div>
 
 
@@ -167,7 +179,7 @@
         <div class="media-card__content">
           <p class="media-card__number">03 / ESENCIA</p>
           <h2 class="media-card__title">TU PIEL,<br>TU TONO</h2>
-          <a class="media-card__link" href="#contacto">EXPLORAR TONOS <span aria-hidden="true">↗️</span></a>
+          <a class="media-card__link" href="#contacto">EXPLORAR TONOS <span aria-hidden="true"> ↗ </span></a>
         </div>
       </article>
 
@@ -181,20 +193,21 @@
 
       <div class="category-bar" role="tablist" aria-label="Categorías de productos">
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-          <i class="fa-solid fa-democrat" aria-hidden="true"></i> Todos
+          <i class="fa-solid fa-star" aria-hidden="true"></i> Todos
         </button>
         <button class="category-pill" type="button" data-category="maquillaje" role="tab" aria-selected="false">
-          <i class="fa-solid fa-hryvnia-sign" aria-hidden="true"></i> MAQUILLAJE
+          <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> MAQUILLAJE
         </button>
         <button class="category-pill" type="button" data-category="skincare" role="tab" aria-selected="false">
-          <i class="fa-solid fa-hockey-puck" aria-hidden="true"></i> SKINCARE
+          <i class="fa-solid fa-droplet" aria-hidden="true"></i> SKINCARE
         </button>
         <button class="category-pill" type="button" data-category="otros" role="tab" aria-selected="false">
-          <i class="fa-solid fa-splotch" aria-hidden="true"></i> OTROS
+          <i class="fa-solid fa-wand-magic" aria-hidden="true"></i> OTROS
         </button>
       </div>
 
       <!--SECCION PARA EL CARRITO DE COMPRAS--->
+      <div class="SLOANE-grid" id="SLOANE-grid"></div> 
 
 
       <!--SECCION PARA LAS PROMOCIONES, OFERTAS O NOTICIAS-->
@@ -213,6 +226,39 @@
     </section>
     
     </main>
+
+
+    <!--==========================IMPOTANTE: CARRO DE COMPRAS=======================-->
+    <div class="cart-SLOANE" id="cart-SLOANE" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-SLOANE-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-SLOANE-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-SLOANE-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+
 
     <!-----------SECCCIÓN FOOTER ----------->
     <footer class="footer-SLOANE">

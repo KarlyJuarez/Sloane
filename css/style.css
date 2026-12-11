@@ -21,7 +21,7 @@ html {
 /* PALETA DE CLORES DE MI DISEÑO */
 
 :root{
-    --fondo: #F5E8E0;
+    --fondo: #FAF6EF;
     --NEGRO: #15181D;
     --titulo: #C5C9CE;
     --CAFE: #795139;
@@ -32,7 +32,10 @@ html {
     --ROSITA: #C99A9E;
     --PASTEL:#ffd6ec;
     --BLANCO: #ffffff;
-  
+    --Menu:#eae3dc;
+    --VINO:#752D40;
+    --QUEMADO:#B59BA7;
+    --OBSCURO:#3B1E28;
 
 
 
@@ -43,7 +46,7 @@ html {
 body {
   margin: 0;
   font-family: "Schibsted Grotesk", sans-serif; /*un tipo de letra que combine*/
-  color: var(--texto);
+  color: var(--BLANCO);
   background: var(--fondo);
   overflow-x: hidden;
 }
@@ -82,7 +85,7 @@ body {
 
 
 .logo-SLOANE img {
-  height: 80px;       /* Ajusta entre 40px y 60px según el diseño de tu logo */
+  height: 100px;       /* Ajusta entre 40px y 60px según el diseño de tu logo */
   width: auto;     
   max-width: 200px; 
   object-fit: contain;
@@ -98,7 +101,7 @@ body {
 
 
 .main-nav__link {
-  color: var(--texto2);
+  color: var(--QUEMADO);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 2px;
@@ -109,7 +112,43 @@ body {
 
 .main-nav__link:hover,
 .main-nav__link:focus-visible {
-  color: #ffffff;
+  color:var(--BORGOÑA);
+}
+/*--CONFIGURACION CARRO DE COMPRAS--*/
+.cart-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 248, 225, 0.35);
+  background: var(--BORGOÑA);
+  color: var(--BLANCO);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease;
+}
+
+
+.cart-trigger:hover {
+  transform: translateY(-1px);
+  background:var(--QUEMADO);
+  color: var(--BORGOÑA);
+}
+
+
+.cart-trigger__count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--MARFIL);
+  color: var(--NEGRO);
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 
@@ -154,8 +193,8 @@ body {
   z-index: 30;
   min-width: 180px;
   padding: 18px;
-  background: var(--fondo2);
-  border: 1px solid #353535;
+  background: var(--BORGOÑA);
+  border: 1px solid #B59BA7;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -168,14 +207,14 @@ body {
 
 
 .mobile-nav a {
-  color: #ffffff;
+  color:var(--QUEMADO);
   font-size: 11px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
 }
-<!-- Aqui-->
+/*-- Aqui--*/
 .intro {
-  padding: clamp(48px, 8vh, 90px) var(--page-gutter) 38px;
+  padding: clamp(48px, 8vh, 90px) var(--CAFE) 38px;
   text-align: center;
 }
 
@@ -199,6 +238,7 @@ body {
   font-weight: 800;
   line-height: 0.98;
   letter-spacing: -3px;
+  font-family:"Georgina", serif;
   
 }
 
@@ -206,7 +246,7 @@ body {
 
 
 .intro-title span {
-  color: #777777;
+  color:var(--BORGOÑA);
 }
 
 
@@ -215,9 +255,11 @@ body {
 .intro-description {
   max-width: 520px;
   margin: 20px auto 0;
-  color: var(--verde);
+  color: var(--CAFE);
   font-size: 12px;
   line-height: 1.8;
+  font-family: "GILL SANS", sans-serif;
+  letter-spacing: 4px;
 }
 
 /*configuración del video y las 2 imágenes en el hero*/
@@ -325,7 +367,7 @@ body {
   align-items: center;
   gap: 16px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.65);
-  color: #ffffff;
+  color:var(--BLANCO);
   font-size: 9px;
   font-weight: 600;
   letter-spacing: 1.8px;
@@ -425,7 +467,7 @@ body {
 .media-card-video:focus-within .video-toggle {
   display: inline-flex;
 }
-/*----CONFIGURACION DE LA B ARRA PARA SELECCIONAR LOS PRODUCTOS----*/
+/*----CONFIGURACION DE LA BARRA PARA SELECCIONAR LOS PRODUCTOS----*/
 .category-bar {
   display: flex;
   align-items: center;
@@ -434,7 +476,7 @@ body {
   flex-wrap: wrap;
   padding: 0.75rem;
   margin-bottom: 2.5rem;
-  background: #ffffff;
+  background:var(--Menu);
   border: 1px solid rgba(0, 55, 96, 0.12);
   border-radius: 999px;
   box-shadow: 0 10px 28px rgba(0, 55, 96, 0.06);
@@ -471,7 +513,7 @@ body {
 
 .newsletter {
   padding:2rem 0;
-  background:linear-gradient(90deg, var(--PASTEL) 0%, var(--ROSITA) 100%);
+  background:linear-gradient(90deg, var(--VINO) 0%, var(--QUEMADO) 100%);
   color:#ffffff
 }
 
@@ -504,8 +546,8 @@ body {
 }
 
 .btn-promo{
-  background:var(--MARFIL);
-  color:var(--BORGOÑA);
+  background:var(--OBSCURO);
+  color:var(--BLANCO);
   border-radius:8px;
   border: none;
   display: inline-block;
@@ -518,10 +560,165 @@ body {
   color: darkorchid;
 }
 
+/*===== CARRO DE COMPRAS =========================*/
+.cart-SLOANE {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 22, 38, 0.55);
+  z-index: 40;
+}
+
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(100%, 380px);
+  height: 100vh;
+  background: #ffffff;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 300ms ease;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+}
+
+
+.cart-drawer.is-open {
+  transform: translateX(0);
+}
+
+
+.cart-SLOANE-header {
+  padding: 1.25rem 1.5rem;
+  background: var(--azul);
+  color: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.cart-close {
+  background: transparent;
+  border: none;
+  color: var(--cream);
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+
+.cart-SLOANE-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+
+.cart-empty {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 2rem;
+  font-size: 0.92rem;
+}
+
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(0, 55, 96, 0.1);
+}
+
+
+.cart-item__info h4 {
+  font-size: 0.95rem;
+  color: var(--azul);
+}
+
+
+.cart-item__info p {
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
+
+.cart-item__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+
+.qty-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 55, 96, 0.25);
+  background: var(--cream);
+  color: var(--azul);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+.cart-SLOANE-footer {
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid rgba(0, 55, 96, 0.12);
+  background: var(--cream);
+}
+
+
+.cart-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+
+.cart-footer-actions {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0.65rem;
+}
+
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  border: none;
+}
+
+
+.btn-primary {
+  background: var(--azul);
+  color: var(--cream);
+}
+
+
+.btn-secondary {
+  background: #ffffff;
+  color: var(--azul);
+  border: 1px solid rgba(0, 55, 96, 0.25);
+}
+
 /* === FOOTER === */
 .footer-SLOANE {
-  background: var(--MARFIL); 
-  color: var(--NEGRO); 
+  background: var(--OBSCURO); 
+  color: var(--BLANCO); 
   padding: 2rem 0 1rem;
   margin-top: 4rem;
   font-family: "Indie Flower", 'cursive';
@@ -532,7 +729,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   padding: 3rem 0 2rem;
   gap: 2rem;
   border-bottom: 1px solid rgba(122, 79, 217, 0.1);
@@ -541,7 +738,9 @@ body {
 
 .footer-logo img {
   max-width: 180px;
-  filter: drop-shadow(0 0 3px rgba(122, 79, 217, 0.1));
+  filter: brightness(0) invert(1);
+  width: 100px;
+  height: auto;
 }
 
 
@@ -556,7 +755,7 @@ body {
   font-size: 0.85rem;
   letter-spacing: 1px;
   font-weight: 700;
-  color: pink;
+  color:var(--Menu);
   margin-bottom: 0.7rem;
   text-transform: uppercase;
 }
@@ -575,7 +774,7 @@ body {
 
 
 .footer-col a {
-  color: var(--CAFE);
+  color: var(--BLANCO);
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -596,14 +795,14 @@ body {
   display: flex;
   justify-content: center;
   gap: 1.2rem;
-  background: #ffe8f3; 
+  background: #ffffff; 
 }
 
 
 .social-icons a {
-  color: var(--CAFE);
-  border: 1.5px solid var(--BORGOÑA);
-  background: #fff4fc;
+  color: var(--BLANCO);
+  border: 1.5px solid var(--BORGOÑA); /* iCONOS DE REDES */
+  background:var(--QUEMADO);
   width: 36px;
   height: 36px;
   border-radius: 8px;
@@ -615,9 +814,9 @@ body {
 
 
 .social-icons a:hover { 
-  border-color: var(--CAFE);
-  color: var(--BLANCO);
-  background: rgba(255, 107, 60, 0.1);
+  border-color: var(--QUEMADO);
+  color: var(--NEGRO);
+  background: rgba(255, 217, 206, 0.1);
   transform: scale(1.05);
 }
 
@@ -627,8 +826,8 @@ body {
   text-align: center;
   padding: 1rem 0;
   font-size: 0.85rem;
-  color: var(--NEGRO);  /*COLOR DE LOS ICONOS*/
-  background: #fffbfd
+  color: var(--BORGOÑA);  /*COLOR DE LOS ICONOS*/
+  background:var(--QUEMADO)
 }
 
 
